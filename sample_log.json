@@ -1,0 +1,12 @@
+[
+  {
+    "TimeGenerated": "2026-08-24T00:00:00Z",
+    "FileName": "test.jpg",
+    "FileType": "image",
+    "Hate": 0,
+    "SelfHarm": 0,
+    "Sexual": 0,
+    "Violence": 2,
+    "IsFlagged": true
+  }
+]

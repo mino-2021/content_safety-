@@ -1,0 +1,4 @@
+azure-functions
+azure-ai-contentsafety
+azure-identity
+azure-monitor-ingestion
